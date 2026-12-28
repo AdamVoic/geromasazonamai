@@ -1,0 +1,82 @@
+GERO MASAŽO NAMAI | GOOGLE AI STUDIO PROMPTAS SU 3D
+
+Sukurk profesionalią, išbaigtą „Gero masažo namai“ svetainę Marijampolėje. Įgyvendink veikiantį React projektą su visais failais ir peržiūra. Visa sąsaja turi būti taisyklinga lietuvių kalba. Tai esamos svetainės atnaujinimo demonstracija.
+
+1. KONTAKTAI
+Gero masažo namai
+Vytauto g. 27A, Marijampolė
++370 673 75548
+geromasazonamai@gmail.com
+Darbo laikas I–V 9.00–18.00
+https://geromasazonamai.lt/
+https://geromasazonamai.lt/kontaktai/
+https://geromasazonamai.lt/kainorastis/
+Pateiktas įvertinimas 4,9 iš 5, 153 atsiliepimai. Prieš viešinimą patvirtink šaltinį ir aktualumą. Kontaktus, paslaugas ir kainas turi patvirtinti savininkai.
+
+2. DIZAINAS
+Sukurk šiltą, subtilią aukštos kokybės SPA estetiką. Naudok dramblio kaulo #F7F2E9, smėlio #DCCCB9, šalavijo žalią #879786, bronzos #A57C58 ir teksto #302A26 spalvas. Valdyk jas CSS kintamaisiais. Parink elegantišką serif antraščių šriftą ir skaitomą sans-serif tekstą su lietuviškomis raidėmis. Naudok dideles nuotraukas, erdvius tarpus, subtilias linijas ir natūralias tekstūras. Animacijos lėtos. Sukurk originalų demonstracinį logotipą su lapo ar akmens ženklu. Tą patį ženklą naudok antraštėje, poraštėje ir public/favicon.svg. Numatyki galimybę pakeisti tikru logotipu.
+
+3. PAGRINDINIS EKRANAS
+Navigacija Pradžia, Paslaugos, SPA ritualai, Kainoraštis, Apie mus, Dovanų kuponai, Kontaktai. Išryškink mygtuką „Registruotis“.
+H1 „Masažai ir SPA ritualai Marijampolėje“.
+Paantraštė „Skirkite laiko sau – atraskite masažus ir grožio procedūras jaukioje aplinkoje.“
+Mygtukai „Registruotis vizitui“ ir „Peržiūrėti paslaugas“. Pridėk tel:+37067375548 nuorodą. Naudok profesionalią SPA aplinkos nuotrauką su natūralia šviesa, lino audiniais ar akmeniu. Iliustracinių vaizdų nepristatyk kaip tikrų salono patalpų. Naudok teisėtai demonstracijai tinkamus vaizdus.
+
+4. PASLAUGOS
+Paruošk redaguojamas kategorijas pagal esamą svetainę
+– Atpalaiduojantys masažai
+– Klasikiniai ir sveikatinantys masažai
+– Masažai dviem
+– SPA ritualai
+– Veido masažai ir procedūros
+– Kūno priežiūros procedūros
+– Lazerinė epiliacija
+Kiekvienai kategorijai pateik originalų trumpą aprašymą, nuotrauką ir mygtuką „Plačiau“. Paspaudus atidaryk išsamų aprašymą su „Registruotis“ mygtuku, perduodančiu pasirinktą paslaugą į užklausos formą. Pridėk paiešką ir filtrus. Kainą bei trukmę rodyk tik iš patvirtinto katalogo. Jei duomenų nėra, rašyk „Kaina ir trukmė derinama registracijos metu“. Nekurk medicininių pažadų, išgalvotų sertifikatų ar nepagrįstų poveikio teiginių.
+
+5. SPA RITUALAI IR DOVANOS
+Sukurk SPA ritualų skiltį su didelėmis nuotraukomis ir subtiliomis kortelėmis. Programų kataloge numatyk pavadinimą, procedūras, trukmę ir kainą. Kol savininkai nepatvirtino duomenų, rodyk kategorijų aprašymus ir užklausos mygtuką. Sukurk elegantišką dovanų kupono pristatymą su mygtuku „Teirautis dėl kupono“. Leisk pasirinkti paslaugą ar pageidaujamą sumą. Nekurk fiktyvaus apmokėjimo.
+
+6. INTERAKTYVŪS 3D ELEMENTAI
+Naudok Three.js arba @react-three/fiber. Sukurk originalią subtilią 3D sceną su akmenimis, švelniai raibuliuojančiu vandeniu ir natūralaus akmens pagrindu. Naudok perspektyvinę kamerą, kryptinį apšvietimą, medžiagas ir minkštus šešėlius. Leisk ribotai pasukti modelį pele ar pirštu ir pridėk mygtuką „Atkurti vaizdą“. Judesys lėtas ir netrukdo skaityti.
+Sukurk pasirinkimą „Atraskite savo ritualą“ su temomis „Poilsis“, „Veido priežiūra“, „Masažas dviem“. Keičiant pasirinkimą keisk scenos apšvietimą ar medžiagas ir rodyk atitinkamas paslaugas. Tai paslaugų vizualizacija, be medicininės diagnostikos.
+3D įkelk dinamiškai. Jei WebGL nepalaikomas, parodyk statinę iliustraciją ir palik veikiančius pasirinkimus. Gerbk prefers-reduced-motion, ribok grafikos raišką mobiliuosiuose ir sustabdyk animaciją, kai scena nematoma.
+
+7. REGISTRACIJA
+Sukurk prieinamą modalinę registracijos formą. Laukai vardas, telefono numeris arba el. paštas, norima paslauga, pageidaujama diena, neprivaloma žinutė. Pasirinkta paslauga turi automatiškai patekti į formą. Patikrink laukus ir pateik aiškias klaidas lietuviškai. Nekurk fiktyvių laisvų laikų. Paaiškink, kad vizito laiką turi patvirtinti salonas.
+Jei nėra serverio, suformuok mailto laišką į geromasazonamai@gmail.com arba SMS į +37067375548. Leisk peržiūrėti ir nukopijuoti tekstą. Aiškiai nurodyk, kad klientas turi išsiųsti žinutę savo programoje. Nerodyk tariamo išsiuntimo patvirtinimo. Neprašyk sveikatos istorijos. Asmens duomenų nesaugok localStorage. Modalas turi užsidaryti Escape klavišu ir grąžinti fokusą į atidariusį mygtuką.
+
+8. APIE MUS IR GALERIJA
+Pristatyk jaukią aplinką, individualų dėmesį ir paslaugų pasirinkimą. Nekurk išgalvotų specialistų vardų ar kvalifikacijų. Vizito eiga „Pasirinkite paslaugą“, „Suderinkite laiką“, „Atvykite pailsėti“.
+Galerijai naudok teisėtai demonstracijai tinkamas nuotraukas ir numatyk vietą savininkų nuotraukoms. Įgyvendink nuotraukų didinimą, rodykles ir Escape. Atsiliepimams naudok tik patvirtintus tekstus ir įvertinimus.
+
+9. DUK IR KONTAKTAI
+Atsakyk, kaip registruotis, pasirinkti masažą, kiek gali trukti vizitas, ar galima atvykti dviese ir kaip teirautis dėl kupono. Procedūros tinkamumą ir kontraindikacijas siūlyk aptarti su specialistu.
+Kontaktų skiltyje rodyk adresą, telefoną, el. paštą ir darbo laiką. Pridėk veikiančias tel, mailto ir Google Maps maršruto nuorodas. Poraštėje pakartok navigaciją ir kontaktus. Privatumo informaciją pritaikyk realioms funkcijoms.
+
+10. MOBILIOJI VERSIJA
+Patikrink 360, 390, 768 ir 1440 px pločius. Venk horizontalaus slinkimo. Mobiliajame ekrane naudok veikiančią navigaciją ir fiksuotą juostą „Skambinti“ bei „Registruotis“, neuždengiančią turinio. Naudok semantinį HTML, vieną H1, nuoseklias antraštes, alt tekstus, matomą klaviatūros fokusą ir pakankamą kontrastą. Nuotraukas žemiau pirmojo ekrano įkelk atidėtai.
+
+11. SEO IR ANALITIKA
+Sukurk lietuvišką title ir meta description apie masažus bei SPA ritualus Marijampolėje. Naudok lang=lt, favicon ir Open Graph metaduomenis. Canonical URL įrašyk tik žinant galutinį domeną. LocalBusiness struktūriniams duomenims naudok tik patvirtintus faktus. Nekurk netikrų atsiliepimų ar AggregateRating. Demonstracinei versijai numatyk noindex, kurį galima pašalinti patvirtinus galutinį domeną.
+Paruošk pasirenkamą Google Analytics 4 integraciją per VITE_GA_MEASUREMENT_ID. Kol nėra ID ir reikiamo sutikimo, analitikos scenarijaus neįkelk. Numatyki sutikimo keitimą. Įvykiai skambučio paspaudimas, paslaugos pasirinkimas, registracijos formos atidarymas. Nesiųsk asmens duomenų į Analytics. README aprašyk, kaip suteikti GA4 prieigą ir patvirtinti domeną Google Search Console. Nežadėk konkrečių Google pozicijų.
+
+12. TECHNINIAI FAILAI IR CLOUDFLARE
+Naudok React, TypeScript, Vite ir npm. Sukurk index.html, src/main.tsx, src/App.tsx, CSS, komponentus, src/data/businessData.ts, paslaugų katalogo duomenis, public/favicon.svg, package.json, package-lock.json, vite.config.ts, tsconfig.json, .gitignore, wrangler.jsonc ir README.md. Komponentai Header, Hero, ServicesSection, SpaRituals, SpaScene, GiftVoucherSection, BookingModal, FAQ, ContactSection ir Footer.
+package.json turi turėti dev, build ir preview komandas. Suderink priklausomybes ir sugeneruok npm package-lock.json. Nepridėk bun.lock ar bun.lockb. Į .gitignore įtrauk node_modules, dist, .env, .env.local ir .wrangler. Slaptų raktų į naršyklės kodą nedėk.
+Paruošk statinį Vite projektą Cloudflare Workers Assets publikavimui. Projekto šaknyje sukurk wrangler.jsonc
+{
+  "name": "gero-masazo-namai",
+  "compatibility_date": "2025-01-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
+Įtrauk wrangler į devDependencies. Cloudflare Builds nustatymai
+Build command npm run build
+Deploy command npx wrangler deploy
+Root directory /
+Build turi sukurti dist/index.html prieš deploy. Į GitHub nekelk node_modules ar dist. README aprašyk vietinį paleidimą ir Cloudflare nustatymus. Esamos svetainės domeno ar DNS nekeisk. Demonstracija bus publikuojama atskiru workers.dev adresu.
+
+13. GALUTINIS PATIKRINIMAS
+Paleisk npm install ir npm run build, jei aplinka leidžia. Ištaisyk klaidas. Patikrink index.html įėjimo failą, importų raidžių dydį, nuotraukų kelius ir favicon. Patikrink 3D valdiklius, atsarginį vaizdą, mobilųjį meniu, paslaugų filtrus, kainoraštį, dovanų kuponų užklausą ir registracijos formą. Jei patikrinimo negali atlikti, aiškiai tai nurodyk. Pateik visus projekto failus. Prieš realų viešinimą savininkai turi patvirtinti kontaktus, paslaugas, kainas, darbo laiką, logotipą, nuotraukas ir įvertinimą.

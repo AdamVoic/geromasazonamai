@@ -1,0 +1,6 @@
+{
+  "name": "Gero masažo namai",
+  "description": "Masažai, SPA ritualai ir grožio procedūros Marijampolėje – demonstracinė atnaujintos svetainės versija.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
